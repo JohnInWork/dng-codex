@@ -20,10 +20,10 @@
       crossorigin
     />
     <!-- «Небесный свод» — новый облик поверх раскладки (23.10.2026). -->
-    <script type="module" crossorigin src="../assets/game-BbWd3xbY.js"></script>
-    <link rel="modulepreload" crossorigin href="../assets/dcss-rpg-visual-overrides-DLoxgX_G.js">
+    <script type="module" crossorigin src="../assets/game-DozrgpSB.js"></script>
+    <link rel="modulepreload" crossorigin href="../assets/dcss-rpg-visual-overrides-DSJAMOD0.js">
     <link rel="modulepreload" crossorigin href="../assets/dist-JpKXDfnl.js">
-    <link rel="stylesheet" crossorigin href="../assets/game-7BxInf-x.css">
+    <link rel="stylesheet" crossorigin href="../assets/game-CR52bC0P.css">
   </head>
   <body data-state="loading" data-screen="menu">
     <main>
@@ -40,6 +40,16 @@
       <canvas id="void-sky" aria-hidden="true"></canvas>
 
       <div class="vignette" aria-hidden="true"></div>
+      <!-- Надел проклятое (04.12.2026): красная вспышка и карточка проклятия поверх всего. -->
+      <div id="curse-reveal" class="curse-reveal" role="alertdialog" aria-modal="true" aria-labelledby="curse-reveal-title" hidden>
+        <div class="curse-reveal-card">
+          <img id="curse-reveal-icon" class="curse-reveal-icon" alt="" />
+          <strong id="curse-reveal-title" class="curse-reveal-title"></strong>
+          <span id="curse-reveal-name" class="curse-reveal-name"></span>
+          <span id="curse-reveal-effect" class="curse-reveal-effect"></span>
+          <button id="curse-reveal-close" class="curse-reveal-close" type="button"></button>
+        </div>
+      </div>
       <div class="grain" aria-hidden="true"></div>
       <!-- Темнота, в которой за главным меню меняется подземелье. -->
       <div id="menu-backdrop" class="menu-backdrop" aria-hidden="true"></div>
